@@ -26,7 +26,7 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 2. Unzip the downloaded file.
 3. Remove the zip file after extraction.
 
-# 🖥️ System, Client, & Game Requirements
+# 🖥️ System Requirements
 
 ## Computer
 | Setting | Requirement | How To Change |
