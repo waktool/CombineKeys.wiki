@@ -65,3 +65,9 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Pause | Button | Pauses and unpauses the combining keys process (also <kbd>F8</kbd>) |
 | Help | Button | Opens the project wiki |
 | Exit | Button | Exits the macro |
+
+# ⚠️ Known Issues
+
+### Supercomputer!
+> [!IMPORTANT]
+> The macro will continue to loop even after all keys are used. This will be addressed in a future release.
