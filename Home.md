@@ -9,9 +9,9 @@ This macro combines all your keys individually. Combining Crystal and Tech keys 
 > [!IMPORTANT]
 > This macro is designed for players that have `Keys Mastery` level 60 or greater so that the mastery perks can be taken advantage of.
 
-| Mastery Level | Perk |
+| Mastery Level | Mastery Perk |
 | --- | --- |
-| 60 | _Small chance to get free Tech Key when combining a Crystal Key_ |
+| 60 | Small chance to get free Tech Key when combining a Crystal Key |
 | 70 | Small chance to get free Secret Key when combining a Tech Key |
 | 99 | 2x chance to get a free Tech Key when combining a Crystal Key |
 | 99 | 2x chance to get a free Secret Key when combining a Tech Key |
