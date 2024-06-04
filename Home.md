@@ -47,7 +47,7 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 1. Load Pet Simulator 99.
 2. Run the macro.
 
-# ⌨️ Hot Keys
+# Hot Keys
 | Key | Function |
 | --- | --- |
 | <kbd>F5</kbd> | Exit the macro |
