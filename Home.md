@@ -41,7 +41,7 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 
 ## Loading the Macro
 1. Navigate to the folder where you extracted the zip file.
-2. Double-click the `CombineKeys.ahk` file. This will initiate the macro and display the user interface.
+2. Double-click the `ahk` file. This will initiate the macro and display the user interface.
 
 ## Regular Use
 1. Load Pet Simulator 99.
