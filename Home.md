@@ -54,9 +54,6 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | <kbd>F5</kbd> | Exit the macro |
 | <kbd>F8</kbd> | Pause the macro |
 
-> [!NOTE]  
->  These shortcuts are configurable in the `Settings.ini` file.
-
 # 🗔 User Interface
 
 | Control | Type | Description |
