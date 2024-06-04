@@ -16,7 +16,7 @@ This macro combines all your keys individually. Combining Crystal and Tech keys 
 | 99 | 2x chance to get a free Tech Key when combining a Crystal Key |
 | 99 | 2x chance to get a free Secret Key when combining a Tech Key |
 
-# 🛠️ Installation
+# Installation
 
 ## AutoHotKey
 Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
@@ -26,9 +26,10 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 2. Unzip the downloaded file.
 3. Remove the zip file after extraction.
 
-# 🖥️ System Requirements
+# Requirements
 
-## Computer
+## Computer Settings
+
 | Setting | Requirement | How To Change |
 | --- | --- | --- |
 | Display Resolution | 1920x1080 | <kbd>Windows</kbd>+<kbd>I</kbd> > `Home` > `Display` |
@@ -36,13 +37,11 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Keyboard | QWERTY | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 | Language | English | <kbd>Windows</kbd>+<kbd>I</kbd> > `Time & language` > `Language & region` |
 
-# ▶️ Running the Macro
+# Using the Macro
 
 ## Loading the Macro
 1. Navigate to the folder where you extracted the zip file.
 2. Double-click the `CombineKeys.ahk` file. This will initiate the macro and display the user interface.
-
-# 🕹️ Using the Macro
 
 ## Regular Use
 1. Load Pet Simulator 99.
@@ -54,7 +53,7 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | <kbd>F5</kbd> | Exit the macro |
 | <kbd>F8</kbd> | Pause the macro |
 
-# 🗔 User Interface
+# User Interface
 
 | Control | Type | Description |
 | --- | --- | --- |
@@ -63,7 +62,7 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Help | Button | Opens the project wiki |
 | Exit | Button | Exits the macro |
 
-# ⚠️ Known Issues
+# Known Issues
 
 ### Supercomputer!
 > [!IMPORTANT]
