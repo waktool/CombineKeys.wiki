@@ -4,7 +4,7 @@ A Pet Simulator 99 macro for Windows.
 
 ## Functionality
 
-This macro combines all your keys individually. Combining Crystal and Tech keys one by one can drastically increases your chances of getting bonus keys.
+This macro individually combines each of your keys. By combining Crystal and Tech keys one at a time, you significantly increase your chances of obtaining bonus keys.
 
 > [!IMPORTANT]
 > This macro is designed for players that have `Keys Mastery` level 60 or greater so that the mastery perks can be taken advantage of.
