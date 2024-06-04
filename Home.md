@@ -62,6 +62,6 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 | Control | Type | Description |
 | --- | --- | --- |
 | Combine Keys | Button | Starts the combining keys process. |
-| Pause | Button | Pauses and unpauses the combining keys process (also <kbd>F8</kbd>. |
+| Pause | Button | Pauses and unpauses the combining keys process (also <kbd>F8</kbd>). |
 | Help | Button | Opens the project wiki. |
 | Exit | Button | Exits the macro. |
