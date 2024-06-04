@@ -11,7 +11,7 @@ This macro combines all your keys individually. Combining Crystal and Tech keys 
 
 | Mastery Level | Perk |
 | --- | --- |
-| 60 | Small chance to get free Tech Key when combining a Crystal Key |
+| 60 | _Small chance to get free Tech Key when combining a Crystal Key_ |
 | 70 | Small chance to get free Secret Key when combining a Tech Key |
 | 99 | 2x chance to get a free Tech Key when combining a Crystal Key |
 | 99 | 2x chance to get a free Secret Key when combining a Tech Key |
@@ -51,8 +51,8 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 # ⌨️ Hot Keys
 | Key | Function |
 | --- | --- |
-| <kbd>F5</kbd> | Exit the macro. |
-| <kbd>F8</kbd> | Pause the macro. |
+| <kbd>F5</kbd> | Exit the macro |
+| <kbd>F8</kbd> | Pause the macro |
 
 > [!NOTE]  
 >  These shortcuts are configurable in the `Settings.ini` file.
@@ -61,7 +61,7 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 
 | Control | Type | Description |
 | --- | --- | --- |
-| Combine Keys | Button | Starts the combining keys process. |
-| Pause | Button | Pauses and unpauses the combining keys process (also <kbd>F8</kbd>). |
-| Help | Button | Opens the project wiki. |
-| Exit | Button | Exits the macro. |
+| Combine Keys | Button | Starts the combining keys process |
+| Pause | Button | Pauses and unpauses the combining keys process (also <kbd>F8</kbd>) |
+| Help | Button | Opens the project wiki |
+| Exit | Button | Exits the macro |
