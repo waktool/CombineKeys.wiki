@@ -64,6 +64,6 @@ Download AutoHotKey 2.0 from https://www.autohotkey.com/ and install it.
 
 # Known Issues
 
-### Supercomputer!
+### Inventory
 > [!IMPORTANT]
 > The macro will continue to loop even after all keys are used. This will be addressed in a future release.
